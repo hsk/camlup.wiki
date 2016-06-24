@@ -128,8 +128,8 @@ exp      ::= INT
           |  XOR exp %prec REF
           |  REF exp
 
-ptn      ::= OR exps { $2 }
-          |  SEMI ptn { $2 }
+ptn      ::= OR exps
+          |  SEMI ptn
 
 ptns     ::= ptn
           |  ptn ptns
